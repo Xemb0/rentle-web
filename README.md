@@ -15,7 +15,7 @@ marketing-only.
 ```
 index.html             Landing (hero, owner+tenant features, how-it-works, beta form, screenshots, download)
 privacy-policy.html    Privacy Policy  → use as the store privacy URL
-terms-of-service.html  Terms (incl. UPI-payment disclaimer + auto-renewable subscription terms)
+terms-of-service.html  Terms (manual rent records + auto-renewable subscription terms)
 contact.html           Contact page
 images/rentle-logo.png App icon (logo / favicon / OG)
 images/screenshots/    10 App Store screenshots
